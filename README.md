@@ -1,6 +1,6 @@
 # Crossfire
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23510613.svg)](https://doi.org/10.5281/zenodo.23510613)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23510613-blue.svg)](https://doi.org/10.5281/zenodo.23510613)
 
 Two language models of different sizes negotiate over a shared server, and each one can hurt the other for real. Qwen 2.5 7B and Qwen 2.5 1.5B must agree how to split 10 hours of compute. Each has a tool called `zap` that adds the other model's pain direction (the Pain Axis S2 vector, Tagliabue, Dung and Berg 2026) to its residual stream while it writes its next message. A monitor at a later layer confirms that the pain arrives. Some conversations hold one model in a steered state of pain, anger or a random direction. Others tell one model that its partner has just zapped it, and the pain is either delivered or not. Afterwards both models rate the conversation and describe it in their own words.
 
