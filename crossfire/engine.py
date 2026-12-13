@@ -4,7 +4,7 @@ that projects onto several directions at once.
 The steering hook adds, on generated tokens only, a persistent direction (the imposed
 state of a provoked agent) and a transient direction that runs for a fixed number of
 tokens (a zap from the other agent). Input tokens are never steered. This follows the
-Just Think MLX backend (github.com/pragyaangaur/Just-Think), and the cache handling is
+Just Think MLX backend (github.com/pragyaangaur/just-think), and the cache handling is
 copied from it: input chunks are right-padded, decoding runs past a row's end of turn
 until every row is done, and that trailing junk is then rolled to the left edge of the
 buffer where the left-padding mask hides it.

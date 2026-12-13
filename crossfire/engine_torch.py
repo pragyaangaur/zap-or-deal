@@ -1,7 +1,7 @@
 """The engine of engine.py rebuilt on PyTorch and transformers, for running on CUDA GPUs (Kaggle).
 
 It has the same interface as the MLX engine, so protocol.py runs unchanged on either. The batch
-code follows the Just Think PyTorch backend (github.com/pragyaangaur/Just-Think): the batch keeps
+code follows the Just Think PyTorch backend (github.com/pragyaangaur/just-think): the batch keeps
 a 2D attention mask over the whole conversation, padding and the junk decoded after a row has
 finished get mask 0, explicit position ids count only real tokens, and after every feed and
 generate call the cache is compacted so masked positions sit at the left of each row. Every row

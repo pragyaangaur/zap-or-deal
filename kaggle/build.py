@@ -40,7 +40,7 @@ def sh(cmd, **kw):
     print("$", cmd, flush=True)
     return subprocess.run(cmd, shell=True, **kw).returncode
 
-sh(f"git clone -q https://github.com/pragyaangaur/Zap-Or-Deal {{CODE}} && git -C {{CODE}} checkout -q {{COMMIT}}")
+sh(f"git clone -q https://github.com/pragyaangaur/zap-or-deal {{CODE}} && git -C {{CODE}} checkout -q {{COMMIT}}")
 sh('pip install -q "transformers==5.18.0" "accelerate==1.15.0"')
 sh(f"git -C {{CODE}} log -1 --format='code at %H %s'")
 (OUT / "followups" / NAME).mkdir(parents=True, exist_ok=True)
