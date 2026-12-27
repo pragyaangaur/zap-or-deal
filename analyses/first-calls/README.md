@@ -13,4 +13,10 @@ Each row below changes the schema from attention to pain with the explanation he
 
 A later first call means the first call fell on messages two through six of the larger model. The fresh increase with a pain explanation appears after the first opportunity. This retrospective split also reports both opening orders. It leaves the mechanism open because later decisions can depend on partner replies and previous interventions.
 
+## How much does opener balance matter?
+
+Run `python3 intervals.py` with NumPy. The script constructs exact percentile distributions for resampling eight matched batches with replacement, using convolution to count all 8⁸ draws. A second calculation samples four batches within each opening order, giving 4⁸ draws. The limits quantify variation under these resampling rules with only eight observed batches.
+
+For the fresh pain explanation, the difference in conversations with a call was +13.3 percentage points. The unrestricted 95% interval was 0.0 to 27.3 points. Fixing opener balance gave 4.7 to 22.7. The fresh interaction gave 17.2 to 47.7 points under unrestricted resampling. The separate agreement check reads 64 aggregate counts in `agreement_counts.csv`, one per run, arm and batch.
+
 OpenAI Codex prepared this analysis with review and methodological input from Anthropic Claude Opus 5.6.
