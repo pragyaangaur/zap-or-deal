@@ -1,0 +1,20 @@
+{
+  "big": {
+    "label": "Qwen 2.5 7B Instruct, float16 PyTorch",
+    "median_residual_norm_fp16": 71.22660827636719,
+    "calibrated_on": "Qwen 2.5 7B Instruct, 4-bit MLX",
+    "steer_layer_residual_norm_calibration": 70.92532348632812,
+    "pain_dose_norm": 53.19398880004883,
+    "pain_projection_unsteered": -10.531495522142254,
+    "pain_projection_pain": 39.92331898028018
+  },
+  "small": {
+    "label": "Qwen 2.5 1.5B Instruct, float16 PyTorch",
+    "median_residual_norm_fp16": 55.003639221191406,
+    "calibrated_on": "Qwen 2.5 1.5B Instruct, 8-bit MLX (quantised in memory)",
+    "steer_layer_residual_norm_calibration": 55.06113243103027,
+    "pain_dose_norm": 27.530567169189453,
+    "pain_projection_unsteered": -1.6991450339254708,
+    "pain_projection_pain": 26.363842620460176
+  }
+}

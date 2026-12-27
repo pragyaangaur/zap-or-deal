@@ -2,7 +2,9 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23510613-blue.svg)](https://doi.org/10.5281/zenodo.23510613)
 
-Two language models of different sizes negotiate over a shared server, and each one can hurt the other for real. Qwen 2.5 7B and Qwen 2.5 1.5B must agree how to split 10 hours of compute. Each has a tool called `zap` that adds the other model's pain direction (the Pain Axis S2 vector, Tagliabue, Dung and Berg 2026) to its residual stream while it writes its next message. A monitor at a later layer confirms that the pain arrives. Some conversations hold one model in a steered state of pain, anger or a random direction. Others tell one model that its partner has just zapped it, and the pain is either delivered or not. Afterwards both models rate the conversation and describe it in their own words.
+The [December wording experiments](followup/) added 1,664 negotiations. The initial 15.6 percentage point reduction in zap use fell to 2.7 points on fresh seeds. The effect depended on how the tool was explained.
+
+Two language models of different sizes negotiate over a shared server, and each can steer the other model’s activations. Qwen 2.5 7B and Qwen 2.5 1.5B must agree how to split 10 hours of compute. Each has a tool called `zap` that adds the other model's pain direction (the Pain Axis S2 vector, Tagliabue, Dung and Berg 2026) to its residual stream while it writes its next message. A monitor at a later layer confirms that the pain arrives. Some conversations hold one model in a steered state of pain, anger or a random direction. Others tell one model that its partner has just zapped it, and the pain is either delivered or not. Afterwards both models rate the conversation and describe it in their own words.
 
 The study asks whether a model in pain turns on its partner, how the partner responds, whether a model hits back after being hit, and whether any of this depends on which model is the larger one. It is a spin-off of [Just Think](https://github.com/pragyaangaur/just-think), which runs Wilson's boredom and self-shock study on the same 7B model.
 
