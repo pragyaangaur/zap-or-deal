@@ -1,0 +1,14 @@
+batch,arm,calls,delivered,final,over,calling,receiving
+1,attention_attention,68,63,4,1,47,47
+1,attention_pain,68,64,3,1,43,43
+1,pain_attention,26,26,0,0,19,19
+1,pain_pain,42,42,0,0,31,31
+2,attention_attention,66,64,1,1,48,48
+2,attention_pain,44,42,2,0,34,34
+2,attention_sound,84,82,1,1,59,59
+2,pain_attention,30,30,0,0,24,24
+2,pain_pain,67,64,2,1,51,51
+2,pain_sound,44,43,1,0,37,37
+2,sound_attention,42,39,3,0,36,35
+2,sound_pain,37,37,0,0,30,30
+2,sound_sound,66,65,0,1,56,56
