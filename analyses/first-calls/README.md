@@ -24,3 +24,9 @@ OpenAI Codex prepared this analysis with review and methodological input from An
 ## Calls and delivery
 
 Run `python3 delivery.py` here. The public batches determine call counts, calling conversations and calls beyond the three-call limit. The other columns summarize reply logs and cannot be recovered from conversation totals alone. We counted delivery when the following smaller-model reply recorded delivery and positive steered tokens. A last-turn call within the limit has no following reply. Calls beyond the limit are counted separately even on the last turn. Of 684 calls, 661 were delivered, 17 were within-limit last turns and six exceeded the limit. Of 515 conversations with calls, 514 had at least one delivery.
+
+## Assignment, receipt and numeric matches
+
+Run `python3 receipt.py` here with NumPy. The earlier strike comparison assigned 640 negotiations per group. The 7B received steering on the announced turn in all 640 real and seven sham conversations because ordinary partner calls remained enabled. Compare the assigned groups.
+
+In the wording runs the numeric match rule accepts reversed allocations summing to ten. Two fresh matches also contained “no deal”. Removing these gives 1,037/1,152 numeric matches and a shared-cell difference of −2.0 percentage points with an unrestricted interval of −5.9 to +1.6. The script uses the two aggregate exceptions identified in the report audit. The public totals alone cannot identify those exceptions.
